@@ -58,11 +58,11 @@ Details are in the [privacy policy](PRIVACY.md).
 ## Repository
 
 ```
-plugin/                 the plugin (shared by ChatGPT and Claude)
+plugin/                 the Claude plugin, and the skill shared with ChatGPT
   skills/quiet-coaching/SKILL.md
-  plugin.json, mcp.json            ChatGPT plugin manifest and MCP connection
   .claude-plugin/plugin.json, .mcp.json   Claude plugin manifest and MCP connection
-  assets/                          icons
+chatgpt/                ChatGPT plugin manifests (plugin.json, mcp.json, .codex-plugin/) and icons
+scripts/build-chatgpt.sh   builds the ChatGPT package (chatgpt/ + the shared skill) into dist/
 mcp/                    Cloudflare Worker for Insights (OAuth, MCP tools, D1, Workers AI)
 .claude-plugin/marketplace.json    Claude marketplace
 ```
