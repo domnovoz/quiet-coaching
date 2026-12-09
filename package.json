@@ -1,6 +1,6 @@
 {
   "name": "quiet-coaching",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Coaching-informed conversation skill for ChatGPT and Claude, with an optional Insights MCP connection.",
   "author": "Dominik Novozámský",
   "repository": {

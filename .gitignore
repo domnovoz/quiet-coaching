@@ -2,3 +2,6 @@
 *.zip
 .context/
 dist/
+bench/data/
+bench/runs/
+bench/.venv/
