@@ -5,6 +5,8 @@
   <img src="assets/icon-light.png" alt="Hand-drawn geometric study for Quiet Coaching" width="160">
 </picture>
 
+[Add to Claude](https://claude.ai/customize/plugins/id/85bb0a14-42f3-46d3-a942-700794635fcd%40anthropic-plugin-directory) · [Add to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af24b3ab2c081918ede66ced2ee4992)
+
 Coaching-informed conversation for ChatGPT and Claude. Quiet Coaching supports your agency: your ability to choose what you want, act on it, reflect and adapt. When the path is clear you get direct help; when your own answer matters more, you get a precise reflection or one focused question, grounded in what you have said and, where your settings allow, in memory.
 
 **Quiet Coaching Insights** is an optional connection. When you want to understand a recurring pattern more deeply, share a short excerpt you choose and get up to three patterns grounded in your own words, a tentative interpretation of each and one open question. Free account, no email needed.
