@@ -69,11 +69,10 @@ plugin/                 the Claude plugin, and the skill shared with ChatGPT
   .claude-plugin/plugin.json, .mcp.json   Claude plugin manifest and MCP connection
 chatgpt/                ChatGPT plugin manifests (plugin.json, mcp.json, .codex-plugin/) and icons
 scripts/build-chatgpt.sh   builds the ChatGPT package (chatgpt/ + the shared skill) into dist/
-mcp/                    Cloudflare Worker for Insights (OAuth, MCP tools, D1, Workers AI)
 .claude-plugin/marketplace.json    Claude marketplace
 ```
 
-The Worker runs entirely on Cloudflare's free tier. Production analysis instructions are supplied as a Worker secret and are not part of this repository. Development notes are in [mcp/README.md](mcp/README.md).
+Insights runs as a hosted service at `https://mcp.dominiknovozamsky.com/mcp` (a Cloudflare Worker with OAuth, D1 and Workers AI). Its server code is maintained privately; what it stores and for how long is described in the [privacy policy](PRIVACY.md).
 
 ## License
 
