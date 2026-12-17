@@ -27,10 +27,10 @@ Or add the marketplace first with `/plugin marketplace add domnovoz/quiet-coachi
 
 Install [Quiet Coaching from the Claude plugin directory](https://claude.ai/customize/plugins/id/85bb0a14-42f3-46d3-a942-700794635fcd%40anthropic-plugin-directory). It includes the skill and the Insights connection.
 
-Or set it up by hand:
+If you already installed the plugin, you have both parts. For just one part, choose either of these options.
 
-- Skill: download [`quiet-coaching.zip`](https://github.com/domnovoz/quiet-coaching/releases/latest) and upload it in Settings > Capabilities > Skills.
-- Insights: Settings > Connectors > Add custom connector, URL `https://mcp.dominiknovozamsky.com/mcp`, then sign in or create an account.
+- **Skill only.** Download [quiet-coaching.zip](https://github.com/domnovoz/quiet-coaching/releases/latest/download/quiet-coaching.zip) and upload it in Settings > Capabilities > Skills.
+- **Insights only.** Connect [Quiet Coaching Insights](https://claude.ai/directory/quiet-coaching-insights) from the Claude directory.
 
 **ChatGPT**
 

@@ -1,8 +1,8 @@
 # Privacy policy
 
-Last updated: 24 November 2026
+Last updated: 17 December 2026
 
-Quiet Coaching is published by Dominik Novozámský ("we"). This policy covers the Quiet Coaching skill and the optional Quiet Coaching Insights service at `https://mcp.dominiknovozamsky.com` (also served for ChatGPT at `https://quiet-coaching-cognitive-insights.domnovoz.workers.dev`; both are the same service and database).
+Quiet Coaching is published by Dominik Novozámský ("we"). This policy covers the Quiet Coaching skill and the optional Quiet Coaching Insights service at `https://mcp.dominiknovozamsky.com`. Older installations may still connect through `https://quiet-coaching-cognitive-insights.domnovoz.workers.dev`. Both addresses use the same service and database.
 
 ## The skill
 
