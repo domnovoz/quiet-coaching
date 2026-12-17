@@ -3,7 +3,38 @@
   "mcpServers": {
     "quiet-coaching-cognitive-insights": {
       "type": "streamable-http",
-      "url": "https://quiet-coaching-cognitive-insights.domnovoz.workers.dev/mcp"
+      "url": "https://mcp.dominiknovozamsky.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "cimd"
+            },
+            "authorizationUrl": "https://mcp.dominiknovozamsky.com/authorize",
+            "tokenUrl": "https://mcp.dominiknovozamsky.com/oauth/token",
+            "registrationUrl": "https://mcp.dominiknovozamsky.com/oauth/register",
+            "baseScopes": [],
+            "defaultScopes": [
+              "mcp"
+            ],
+            "scopesSupported": [
+              "mcp"
+            ],
+            "revocationUrl": "https://mcp.dominiknovozamsky.com/oauth/token",
+            "resource": "https://mcp.dominiknovozamsky.com/mcp",
+            "tokenEndpointAuthMethodsSupported": [
+              "client_secret_basic",
+              "client_secret_post",
+              "none",
+              "private_key_jwt"
+            ],
+            "authorizationServerBase": "https://mcp.dominiknovozamsky.com",
+            "authorizationResponseIssParameterSupported": true,
+            "oidcEnabled": false
+          }
+        }
+      }
     }
   }
 }

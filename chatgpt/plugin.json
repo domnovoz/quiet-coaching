@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "quiet-coaching-insights",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Coaching-informed conversation that supports your agency, with an optional Insights connection for excerpts you choose to share.",
   "extensions": {
     "com.openai": {
@@ -85,7 +85,7 @@
         "demo_recording_url": "https://github.com/domnovoz/quiet-coaching/blob/main/assets/quiet-coaching-demo.mp4"
       },
       "publication": {
-        "release_notes": "Quiet Coaching 1.0: a refined coaching skill and an openly available Insights connection with simple username sign-in, no excerpt storage, and tools to review and delete saved insights.",
+        "release_notes": "Quiet Coaching Insights now connects through mcp.dominiknovozamsky.com. Sign in with your existing account.",
         "countries": []
       }
     }
