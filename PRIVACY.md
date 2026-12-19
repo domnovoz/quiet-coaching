@@ -10,20 +10,20 @@ The Quiet Coaching skill is a set of instructions that runs inside the assistant
 
 ## Quiet Coaching Insights
 
-Insights is optional. It runs only when you connect it and ask your assistant to analyze a specific excerpt that you agree to share.
+Insights is optional. It runs only when you connect it and ask your assistant to analyze a specific excerpt that you agree to share. Until you sign in, your assistant can see that Insights exists, but nothing about you is sent to it or stored.
 
 **What we collect**
 
 | Data | Why | How long |
 | --- | --- | --- |
-| Username and a salted password hash | To sign you in | Until you delete your account |
+| Email address (or username for older accounts) and a salted password hash | To sign you in | Until you delete your account |
 | The excerpt you agree to share | To produce the analysis | Not stored. It is processed in memory and discarded when the analysis returns |
 | The analysis result (patterns, short quotes from your excerpt, interpretations and one question) | So you can review earlier insights | Up to 90 days, or until you delete it |
-| Daily usage counters keyed to your account, and a one-way hash of the network address used to create accounts | Fair use of the free allowance and abuse prevention | Removed after the day ends |
+| Daily usage counters keyed to your account, hashed sign-in identifiers and a one-way hash of the network address used to create accounts | Fair use of the free allowance and abuse prevention | Removed after the day ends |
 | Sign-in tokens issued to your assistant | To keep the connection signed in | Access tokens expire after 1 hour, refresh tokens after 90 days |
 | Error logs without excerpt or result content | To keep the service working | Up to 7 days in Cloudflare logs |
 
-We do not ask for your email, name or any other profile information. We do not request or reconstruct your conversation history, memory or files. We do not sell data, use it for advertising, share it with third parties for their own purposes, or use your excerpts or results to train models.
+We use your email address to identify your account and sign you in. We do not use it for marketing. We do not request or reconstruct your conversation history, memory or files. We do not sell data, use it for advertising, share it with third parties for their own purposes, or use your excerpts or results to train models.
 
 **Who processes it.** The service runs on Cloudflare Workers, D1 and KV, and analysis runs on Cloudflare Workers AI. Cloudflare processes this data on our behalf under the [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/). Deleted database records may remain in Cloudflare's point-in-time recovery history for up to 7 days before they are permanently gone.
 

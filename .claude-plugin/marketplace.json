@@ -1,13 +1,18 @@
 {
   "name": "quiet-coaching",
-  "owner": { "name": "Dominik Novozámský", "url": "https://github.com/domnovoz" },
-  "metadata": { "description": "Quiet Coaching for Claude: a coaching-informed conversation skill with an optional Insights connector." },
+  "owner": {
+    "name": "Dominik Novozámský",
+    "url": "https://github.com/domnovoz"
+  },
+  "metadata": {
+    "description": "Quiet Coaching makes Claude coach you instead of flattering you or deciding for you."
+  },
   "plugins": [
     {
       "name": "quiet-coaching",
       "source": "./plugin",
-      "description": "Thoughtful, coaching-informed conversation that supports your agency, with an optional Insights connection for excerpts you choose to share.",
-      "version": "1.1.0",
+      "description": "Makes Claude coach you instead of flattering you or deciding for you. It tells you the truth when you ask whether you were wrong, hands back choices that are yours and just does the work when that is all you need. Up to 42% less flattery and 40% more support for your agency on peer-reviewed benchmarks. Free, no account.",
+      "version": "1.2.0",
       "category": "productivity"
     }
   ]
