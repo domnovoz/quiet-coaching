@@ -9,32 +9,34 @@
 
 Coaching-informed conversation for ChatGPT and Claude. Quiet Coaching supports your agency: your ability to choose what you want, act on it, reflect and adapt. When the path is clear you get direct help; when your own answer matters more, you get a precise reflection or one focused question, grounded in what you have said and, where your settings allow, in memory.
 
-**Quiet Coaching Insights** is an optional connection. When you want to understand a recurring pattern more deeply, share a short excerpt you choose and get up to three patterns grounded in your own words, a tentative interpretation of each and one open question. Create a free account with your email and a password.
+Install it and it works. No account, no sign-in.
+
+**Quiet Coaching Insights** is a separate, optional add-on. When you want to understand a recurring pattern more deeply, share a short excerpt you choose and get up to three patterns grounded in your own words, a tentative interpretation of each and one open question. It needs a free account with your email and a password.
 
 [Read the skill](plugin/skills/quiet-coaching/SKILL.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Support](SUPPORT.md)
 
 ## Install
 
-**Claude Code**
-
-```
-/plugin install quiet-coaching --marketplace domnovoz/quiet-coaching
-```
-
-Or add the marketplace first with `/plugin marketplace add domnovoz/quiet-coaching`, then `/plugin install quiet-coaching@quiet-coaching`.
-
 **Claude (web, desktop, mobile)**
 
-Install [Quiet Coaching from the Claude plugin directory](https://claude.ai/customize/plugins/id/85bb0a14-42f3-46d3-a942-700794635fcd%40anthropic-plugin-directory). It includes the skill and the Insights connection.
-
-If you already installed the plugin, you have both parts. For just one part, choose either of these options.
-
-- **Skill only.** Download [quiet-coaching.zip](https://github.com/domnovoz/quiet-coaching/releases/latest/download/quiet-coaching.zip) and upload it in Settings > Capabilities > Skills.
-- **Insights only.** Connect [Quiet Coaching Insights](https://claude.ai/directory/quiet-coaching-insights) from the Claude directory.
+Install [Quiet Coaching from the Claude plugin directory](https://claude.ai/customize/plugins/id/85bb0a14-42f3-46d3-a942-700794635fcd%40anthropic-plugin-directory). Or download [quiet-coaching.zip](https://github.com/domnovoz/quiet-coaching/releases/latest/download/quiet-coaching.zip) and upload it in Settings > Capabilities > Skills.
 
 **ChatGPT**
 
-Install [Quiet Coaching from the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6af24b3ab2c081918ede66ced2ee4992). It includes the skill and the Insights connection.
+Install [Quiet Coaching from the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6af24b3ab2c081918ede66ced2ee4992).
+
+**Claude Code**
+
+```
+/plugin marketplace add domnovoz/quiet-coaching
+/plugin install quiet-coaching@quiet-coaching
+```
+
+**Any terminal assistant**
+
+```sh
+npx skills add domnovoz/quiet-coaching
+```
 
 **npm**
 
@@ -43,6 +45,11 @@ npm install quiet-coaching
 ```
 
 The skill is at `node_modules/quiet-coaching/plugin/skills/quiet-coaching/SKILL.md`.
+
+## Add Insights
+
+- **Claude:** connect [Quiet Coaching Insights](https://claude.ai/directory/quiet-coaching-insights) from the Claude directory. In Claude Code: `/plugin install quiet-coaching-insights@quiet-coaching`.
+- **Anywhere else:** add `https://mcp.dominiknovozamsky.com/mcp` as a custom connector.
 
 ## How Insights handles data
 
@@ -66,8 +73,9 @@ Details are in the [privacy policy](PRIVACY.md).
 ```
 plugin/                 the Claude plugin, and the skill shared with ChatGPT
   skills/quiet-coaching/SKILL.md
-  .claude-plugin/plugin.json, .mcp.json   Claude plugin manifest and MCP connection
-chatgpt/                ChatGPT plugin manifests (plugin.json, mcp.json, .codex-plugin/) and icons
+  .claude-plugin/plugin.json   Claude plugin manifest
+insights/               the optional Insights add-on: Claude plugin with .mcp.json, and chatgpt-mcp.json
+chatgpt/                ChatGPT plugin manifests (plugin.json, .codex-plugin/) and icons
 scripts/build-chatgpt.sh   builds the ChatGPT package (chatgpt/ + the shared skill) into dist/
 .claude-plugin/marketplace.json    Claude marketplace
 ```

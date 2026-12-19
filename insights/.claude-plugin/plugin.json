@@ -1,0 +1,24 @@
+{
+  "name": "quiet-coaching-insights",
+  "version": "1.2.0",
+  "description": "Optional add-on to Quiet Coaching: share a short excerpt you choose and get up to three patterns in your own words, a tentative reading of each and one open question. Needs a free account.",
+  "author": {
+    "name": "Dominik Novozámský",
+    "url": "https://github.com/domnovoz"
+  },
+  "homepage": "https://github.com/domnovoz/quiet-coaching",
+  "repository": "https://github.com/domnovoz/quiet-coaching",
+  "license": "UNLICENSED",
+  "keywords": [
+    "coaching",
+    "reflection",
+    "patterns",
+    "insights"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/domnovoz/quiet-coaching/blob/main/PRIVACY.md",
+  "displayName": "Quiet Coaching Insights",
+  "supportUrl": "https://github.com/domnovoz/quiet-coaching/blob/main/SUPPORT.md",
+  "documentationUrl": "https://github.com/domnovoz/quiet-coaching#readme",
+  "termsOfServiceUrl": "https://github.com/domnovoz/quiet-coaching/blob/main/TERMS.md"
+}

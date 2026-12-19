@@ -1,13 +1,25 @@
 {
   "name": "quiet-coaching",
-  "owner": { "name": "Dominik Novozámský", "url": "https://github.com/domnovoz" },
-  "metadata": { "description": "Quiet Coaching for Claude: a coaching-informed conversation skill with an optional Insights connector." },
+  "owner": {
+    "name": "Dominik Novozámský",
+    "url": "https://github.com/domnovoz"
+  },
+  "metadata": {
+    "description": "Quiet Coaching for Claude: a coaching-informed conversation skill, and the optional Insights add-on."
+  },
   "plugins": [
     {
       "name": "quiet-coaching",
       "source": "./plugin",
-      "description": "Thoughtful, coaching-informed conversation that supports your agency, with an optional Insights connection for excerpts you choose to share.",
-      "version": "1.1.0",
+      "description": "Thoughtful, coaching-informed conversation that supports your agency: direct help when the path is clear, a reflection or one focused question when your own answer matters more.",
+      "version": "1.2.0",
+      "category": "productivity"
+    },
+    {
+      "name": "quiet-coaching-insights",
+      "source": "./insights",
+      "description": "Optional add-on to Quiet Coaching: share a short excerpt you choose and get up to three patterns in your own words, a tentative reading of each and one open question. Needs a free account.",
+      "version": "1.2.0",
       "category": "productivity"
     }
   ]
