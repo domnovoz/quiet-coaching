@@ -5,20 +5,13 @@
     "url": "https://github.com/domnovoz"
   },
   "metadata": {
-    "description": "Quiet Coaching makes Claude coach you instead of flattering you or deciding for you. Plus Insights, an optional add-on."
+    "description": "Quiet Coaching makes Claude coach you instead of flattering you or deciding for you."
   },
   "plugins": [
     {
       "name": "quiet-coaching",
       "source": "./plugin",
       "description": "Makes Claude coach you instead of flattering you or deciding for you. It tells you the truth when you ask whether you were wrong, hands back choices that are yours and just does the work when that is all you need. Up to 42% less flattery and 40% more support for your agency on peer-reviewed benchmarks. Free, no account.",
-      "version": "1.2.0",
-      "category": "productivity"
-    },
-    {
-      "name": "quiet-coaching-insights",
-      "source": "./insights",
-      "description": "Optional add-on to Quiet Coaching: share a short excerpt you choose and get up to three patterns in your own words, a tentative reading of each and one open question. Needs a free account.",
       "version": "1.2.0",
       "category": "productivity"
     }

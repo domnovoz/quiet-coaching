@@ -15,7 +15,7 @@ Most assistants flatter you, accept how you framed the problem and quietly make 
 - **When you ask whether you were wrong, it tells you the truth,** even when the answer is yes.
 - **When the choice is yours, it hands it back** with one question worth answering, grounded in what you have already told it.
 
-Free. No account, no sign-in. [See it in action](https://dominiknovozamsky.com/quiet-coaching).
+Free. No account needed. [See it in action](https://dominiknovozamsky.com/quiet-coaching).
 
 ## Results
 
@@ -62,12 +62,11 @@ npm install quiet-coaching
 
 The skill is at `node_modules/quiet-coaching/plugin/skills/quiet-coaching/SKILL.md`.
 
-## Add Insights
+## Insights (optional)
 
-Insights is a separate, optional add-on. When you want to understand a recurring pattern more deeply, share a short excerpt you choose and get up to three patterns grounded in your own words, a tentative reading of each and one open question. It needs a free account.
+When a pattern keeps coming back, share a short excerpt you choose and get up to three patterns grounded in your own words, a tentative reading of each and one open question.
 
-- **Claude:** connect [Quiet Coaching Insights](https://claude.ai/directory/quiet-coaching-insights) from the Claude directory. In Claude Code: `/plugin install quiet-coaching-insights@quiet-coaching`.
-- **Anywhere else:** add `https://mcp.dominiknovozamsky.com/mcp` as a custom connector.
+Insights comes with the plugin and stays out of the way until you want it. Quiet Coaching works fully without it. Insights needs a free account: in ChatGPT you are asked to sign in the first time you use it, and in Claude you connect it in the plugin's settings. You can also connect it on its own: [Quiet Coaching Insights in the Claude directory](https://claude.ai/directory/quiet-coaching-insights), or `https://mcp.dominiknovozamsky.com/mcp` as a custom connector.
 
 ## How Insights handles data
 
@@ -91,9 +90,8 @@ Details are in the [privacy policy](PRIVACY.md).
 ```
 plugin/                 the Claude plugin, and the skill shared with ChatGPT
   skills/quiet-coaching/SKILL.md
-  .claude-plugin/plugin.json   Claude plugin manifest
-insights/               the optional Insights add-on: Claude plugin with .mcp.json, and chatgpt-mcp.json
-chatgpt/                ChatGPT plugin manifests (plugin.json, .codex-plugin/) and icons
+  .claude-plugin/plugin.json, .mcp.json   Claude plugin manifest and the optional Insights connection
+chatgpt/                ChatGPT plugin manifests (plugin.json, mcp.json, .codex-plugin/) and icons
 scripts/build-chatgpt.sh   builds the ChatGPT package (chatgpt/ + the shared skill) into dist/
 .claude-plugin/marketplace.json    Claude marketplace
 ```

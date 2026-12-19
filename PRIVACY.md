@@ -10,7 +10,7 @@ The Quiet Coaching skill is a set of instructions that runs inside the assistant
 
 ## Quiet Coaching Insights
 
-Insights is optional. It runs only when you connect it and ask your assistant to analyze a specific excerpt that you agree to share.
+Insights is optional. It runs only when you connect it and ask your assistant to analyze a specific excerpt that you agree to share. Until you sign in, your assistant can see that Insights exists, but nothing about you is sent to it or stored.
 
 **What we collect**
 
