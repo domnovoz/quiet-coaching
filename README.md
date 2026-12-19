@@ -7,7 +7,7 @@
 
 [Add to Claude](https://claude.ai/customize/plugins/id/85bb0a14-42f3-46d3-a942-700794635fcd%40anthropic-plugin-directory) · [Add to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af24b3ab2c081918ede66ced2ee4992)
 
-**AI measurably decreases your agency. Quiet Coaching gives it back.**
+**AI measurably decreases agency. Quiet Coaching gives it back.**
 
 Most assistants flatter you, accept how you framed the problem and quietly make your decisions for you. Quiet Coaching is a plugin for Claude and ChatGPT that changes that:
 
