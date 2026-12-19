@@ -10,3 +10,6 @@ cp -R "$root/chatgpt/." "$out/"
 cp -R "$root/plugin/skills" "$out/skills"
 (cd "$out" && zip -qr "$root/dist/quiet-coaching-chatgpt.zip" . -x '.DS_Store' '*/.DS_Store')
 echo "built $out and dist/quiet-coaching-chatgpt.zip"
+rm -f "$root/dist/quiet-coaching.zip"
+(cd "$root/plugin/skills" && zip -q "$root/dist/quiet-coaching.zip" quiet-coaching/SKILL.md)
+node "$root/scripts/check-release.mjs"

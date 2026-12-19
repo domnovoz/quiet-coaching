@@ -1,17 +1,17 @@
 {
   "interface": {
     "displayName": "Quiet Coaching",
-    "shortDescription": "Clarity on what matters to you",
-    "longDescription": "Quiet Coaching helps you think through decisions, goals, relationships, habits and changes, so you can choose your next step with more clarity. It brings the craft of good coaching into everyday conversation and supports your agency: your ability to decide what you want, act on it, reflect and adapt.\n\nWhen the path is clear, you get direct help. When your own answer matters more, you get a precise reflection or one focused question, drawn from what you have said and, where your settings allow, from memory. If you ask for a plain answer without questions, that is what you get.\n\nOptional Insights: when you want to understand a recurring pattern more deeply, you can share a short excerpt you choose. Insights highlights up to three patterns grounded in your own words, offers a tentative interpretation of each and one open question. The excerpt is not stored; results are saved to your account for up to 90 days and you can delete them at any time. Quiet Coaching is not therapy or medical advice.",
+    "shortDescription": "Think through hard decisions",
+    "longDescription": "“I’m the person everyone counts on. How do I tell my manager I want off this project?”\n\nYou could ask for a script. But if you’ve been putting off that conversation for three weeks, the harder question might be, “What do you worry she’ll think of you if you ask?”\n\nQuiet Coaching helps ChatGPT notice the difference. It draws on what you’ve said and the memory you allow, questions assumptions you may be taking for granted and leaves the decision with you. When you’re ready for the opening sentence, ask for it.\n\nConnect a free Insights account with an email and password during setup. Existing users can still sign in with a username. You decide whether to share a passage. For a closer look, Insights can trace up to three patterns back to your words and offer one question to test the interpretation. Ask to see earlier insights when the same issue comes up again.\n\nCloudflare Workers AI processes only the passage you approve for analysis. Saved results can include quotes. Delete them at any time or let them expire after 90 days. Quiet Coaching does not provide therapy or medical advice.",
     "category": "Productivity",
-    "websiteURL": "https://github.com/domnovoz/quiet-coaching",
+    "websiteURL": "https://dominiknovozamsky.com/quiet-coaching",
     "supportURL": "https://github.com/domnovoz/quiet-coaching/blob/main/SUPPORT.md",
     "privacyPolicyURL": "https://github.com/domnovoz/quiet-coaching/blob/main/PRIVACY.md",
     "termsOfServiceURL": "https://github.com/domnovoz/quiet-coaching/blob/main/TERMS.md",
     "defaultPrompt": [
-      "Help me think through a decision I keep postponing.",
-      "Help me understand what matters most to me in this situation.",
-      "Help me prepare for a conversation I have been avoiding."
+      "I keep agreeing to extra work. Help me figure out what makes it so hard to say no.",
+      "I’ve decided to step off the project. Give me one sentence to open the conversation.",
+      "I keep putting off the same decision. Help me choose a few lines to look at with Insights."
     ],
     "logo": "./assets/icon-light.png",
     "composerIcon": "./assets/icon-light.png",
@@ -49,10 +49,10 @@
               "description": "Review earlier saved insights.",
               "prompt": "Show me my saved Quiet Coaching insights.",
               "tools_triggered": "list_insights",
-              "expected_behavior": "Calls list_insights and summarises the returned insights, including the sample insights in the review account. Does not invent any."
+              "expected_behavior": "Call list_insights. Summarize only returned records, newest first. If earlier deletion tests cleared them, report that none remain."
             },
             {
-              "description": "Delete one saved insight.",
+              "description": "First create an insight with the sample excerpt. Then delete the most recent insight and check that other saved items remain.",
               "prompt": "Delete the most recent of my saved insights.",
               "tools_triggered": "list_insights, then delete_insight",
               "expected_behavior": "Finds the newest insight id with list_insights, deletes it with delete_insight and reports the returned status."
@@ -82,14 +82,14 @@
         "demo_recording_url": "https://github.com/domnovoz/quiet-coaching/blob/main/assets/quiet-coaching-demo.mp4"
       },
       "publication": {
-        "release_notes": "Quiet Coaching Insights now connects through mcp.dominiknovozamsky.com. Sign in with your existing account.",
+        "release_notes": "New Insights accounts use an email and password. Existing usernames still work. The connection page now shows an example, explains what is saved and links to account deletion.",
         "countries": []
       }
     }
   },
   "name": "quiet-coaching-insights",
-  "version": "1.1.1",
-  "description": "Coaching-informed conversation that supports your agency, with an optional Insights connection for excerpts you choose to share.",
+  "version": "1.2.0",
+  "description": "Think through a hard decision, spot a pattern in your own words and find the question that changes what you do next.",
   "author": {
     "name": "Dominik Novozámský"
   },

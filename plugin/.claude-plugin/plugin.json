@@ -1,12 +1,12 @@
 {
   "name": "quiet-coaching",
-  "version": "1.1.0",
-  "description": "Thoughtful, coaching-informed conversation that supports your agency: direct help when the path is clear, a reflection or one focused question when your own answer matters more. Optional Insights connection highlights patterns in excerpts you choose to share.",
+  "version": "1.2.0",
+  "description": "“I said yes again. Friday was meant for the book.” Quiet Coaching helps Claude notice what your latest request might cost you. Get one question when you’re torn, direct help when you’ve decided, and a closer look at passages you choose with Insights.",
   "author": {
     "name": "Dominik Novozámský",
     "url": "https://github.com/domnovoz"
   },
-  "homepage": "https://github.com/domnovoz/quiet-coaching",
+  "homepage": "https://dominiknovozamsky.com/quiet-coaching",
   "repository": "https://github.com/domnovoz/quiet-coaching",
   "license": "UNLICENSED",
   "keywords": [

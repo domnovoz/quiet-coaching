@@ -1,13 +1,13 @@
 {
   "name": "quiet-coaching",
-  "version": "1.1.0",
-  "description": "Coaching-informed conversation skill for ChatGPT and Claude, with an optional Insights MCP connection.",
+  "version": "1.2.0",
+  "description": "Think through a hard decision, spot a pattern in your own words and find the question that changes what you do next.",
   "author": "Dominik Novozámský",
   "repository": {
     "type": "git",
     "url": "https://github.com/domnovoz/quiet-coaching.git"
   },
-  "homepage": "https://github.com/domnovoz/quiet-coaching#readme",
+  "homepage": "https://dominiknovozamsky.com/quiet-coaching",
   "license": "UNLICENSED",
   "keywords": [
     "agent-skills",
@@ -22,6 +22,9 @@
     ".claude-plugin/",
     "SUPPORT.md",
     "PRIVACY.md",
-    "TERMS.md"
+    "TERMS.md",
+    "BENCHMARKS.md",
+    "assets/icon-dark.png",
+    "assets/icon-light.png"
   ]
 }
