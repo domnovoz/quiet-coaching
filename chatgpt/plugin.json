@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "quiet-coaching-insights",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Strengthen your judgment and make decisions you can stand behind with coaching built into everyday conversations.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Quiet Coaching",
         "shortDescription": "Coaching for better decisions",
-        "longDescription": "Quiet Coaching brings modern coaching into everyday conversations. It helps you build agency, the ability to decide what matters to you and act on it.\n\nSay you want to leave a project, but you’re proud of being the person everyone counts on. Quiet Coaching might ask, “What would a dependable handover look like?” That question gives you room to do both.\n\nDeveloped by executive coach Dominik Novozámský, it draws on Co-Active coaching and self-determination theory. It uses what you’ve already shared to spot tensions, offer honest feedback and ask one focused question. When you want a direct answer, you get one.\n\nStart without an account. For a closer look at a recurring pattern, sign in to Insights and share a passage you choose. You can revisit or delete saved insights.\n\nIn the developer’s tests on two language models, responses showed up to 40% more support for user agency on HumanAgencyBench and up to 42% less flattery on ELEPHANT.",
+        "longDescription": "Quiet Coaching brings executive coaching into everyday conversations. Say you want to leave a project, but you’re proud of being the person everyone counts on. It might ask, “What would a dependable handover look like?” Drawing on Co-Active coaching and self-determination theory, it helps you question assumptions and build trust in your own judgment.\n\nIn the developer’s tests, replies showed up to 40% more support for your agency on HumanAgencyBench and up to 42% less flattery on ELEPHANT. Start without an account. If you want to explore a recurring pattern, sign in to Insights and share a passage you choose.",
         "category": "Productivity",
         "websiteURL": "https://dominiknovozamsky.com/quiet-coaching",
         "supportURL": "https://github.com/domnovoz/quiet-coaching/blob/main/SUPPORT.md",
@@ -85,7 +85,7 @@
         }
       },
       "publication": {
-        "release_notes": "Works right away, with no account. Insights is now optional: you sign in only when you first use it.",
+        "release_notes": "Shorter directory description with a coaching example and a clearer explanation of when Insights requires sign-in.",
         "countries": []
       }
     }

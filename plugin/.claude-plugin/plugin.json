@@ -1,7 +1,7 @@
 {
   "name": "quiet-coaching",
   "version": "1.2.0",
-  "description": "Quiet Coaching helps you build agency in everyday conversations with Claude. Drawing on Co-Active coaching and self-determination theory, it challenges assumptions, notices when a choice conflicts with your goals and asks a question that helps you find your own way forward. In the developer’s tests on two language models, responses showed up to 40% more support for user agency on HumanAgencyBench and up to 42% less flattery on ELEPHANT. Start without an account. For a closer look at a recurring pattern, sign in to Insights and share a passage you choose. You can revisit or delete saved insights.",
+  "description": "Quiet Coaching brings executive coaching into everyday conversations. Say you want to leave a project, but you’re proud of being the person everyone counts on. It might ask, “What would a dependable handover look like?” Drawing on Co-Active coaching and self-determination theory, it helps you question assumptions and build trust in your own judgment.\n\nIn the developer’s tests, replies showed up to 40% more support for your agency on HumanAgencyBench and up to 42% less flattery on ELEPHANT. Start without an account. If you want to explore a recurring pattern, sign in to Insights and share a passage you choose.",
   "author": {
     "name": "Dominik Novozámský",
     "url": "https://github.com/domnovoz"
