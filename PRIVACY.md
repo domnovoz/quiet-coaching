@@ -1,6 +1,6 @@
 # Privacy policy
 
-Last updated: 17 December 2026
+Last updated: 19 December 2026
 
 Quiet Coaching is published by Dominik Novozámský ("we"). This policy covers the Quiet Coaching skill and the optional Quiet Coaching Insights service at `https://mcp.dominiknovozamsky.com`. Older installations may still connect through `https://quiet-coaching-cognitive-insights.domnovoz.workers.dev`. Both addresses use the same service and database.
 
@@ -10,7 +10,9 @@ The Quiet Coaching skill is a set of instructions that runs inside the assistant
 
 ## Quiet Coaching Insights
 
-Insights is optional. It runs only when you connect it and ask your assistant to analyze a specific excerpt that you agree to share. Until you sign in, your assistant can see that Insights exists, but nothing about you is sent to it or stored.
+You can use the coaching skill without a Quiet Coaching account. Your assistant can contact our server to discover tools or request a general decision exercise. The exercise takes no input. These requests include technical information such as the client type and network address. They do not require your conversation text.
+
+Sign in to Insights to analyze a passage you agree to share or to manage saved results. The service discards the original passage after analysis. A saved result may include short quotes from it.
 
 **What we collect**
 
