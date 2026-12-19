@@ -2,13 +2,13 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "quiet-coaching-insights",
   "version": "1.2.0",
-  "description": "Makes ChatGPT coach you instead of flattering you or deciding for you.",
+  "description": "Strengthen your judgment and make decisions you can stand behind with coaching built into everyday conversations.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Quiet Coaching",
-        "shortDescription": "Coaches you instead of flattering you",
-        "longDescription": "AI measurably decreases agency. Quiet Coaching gives it back.\n\nMost assistants flatter you, accept how you framed the problem and quietly make your decisions for you. Quiet Coaching changes that. When you just need something done, it does it. When you ask whether you were in the wrong, it tells you the truth, even when the answer is yes. When the choice is yours, it hands it back with one question worth answering, grounded in what you have already told it.\n\nTested on two peer-reviewed benchmarks and one of its author's own, with Claude Sonnet and Opus: up to 42% less flattery (ELEPHANT), 40% more support for human agency (HumanAgencyBench) and 88% better at telling a decision that is yours from work you want done.\n\nOptional Insights: when a pattern keeps coming back, share a short excerpt you choose and get up to three patterns in your own words, a tentative reading of each and one open question. Only Insights needs a free account, and only when you first use it. The excerpt is never stored.\n\nFree, and no account needed. Made by Dominik Novozámský, an executive coach, and built on the Co-Active coaching model and self-determination theory. Quiet Coaching is not therapy or medical advice.",
+        "shortDescription": "Coaching for better decisions",
+        "longDescription": "Quiet Coaching brings modern coaching into everyday conversations. It helps you build agency, the ability to decide what matters to you and act on it.\n\nSay you want to leave a project, but you’re proud of being the person everyone counts on. Quiet Coaching might ask, “What would a dependable handover look like?” That question gives you room to do both.\n\nDeveloped by executive coach Dominik Novozámský, it draws on Co-Active coaching and self-determination theory. It uses what you’ve already shared to spot tensions, offer honest feedback and ask one focused question. When you want a direct answer, you get one.\n\nStart without an account. For a closer look at a recurring pattern, sign in to Insights and share a passage you choose. You can revisit or delete saved insights.\n\nIn the developer’s tests on two language models, responses showed up to 40% more support for user agency on HumanAgencyBench and up to 42% less flattery on ELEPHANT.",
         "category": "Productivity",
         "websiteURL": "https://dominiknovozamsky.com/quiet-coaching",
         "supportURL": "https://github.com/domnovoz/quiet-coaching/blob/main/SUPPORT.md",

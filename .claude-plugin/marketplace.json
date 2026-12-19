@@ -5,13 +5,13 @@
     "url": "https://github.com/domnovoz"
   },
   "metadata": {
-    "description": "Quiet Coaching makes Claude coach you instead of flattering you or deciding for you."
+    "description": "Strengthen your judgment and make decisions you can stand behind with coaching built into everyday conversations."
   },
   "plugins": [
     {
       "name": "quiet-coaching",
       "source": "./plugin",
-      "description": "Makes Claude coach you instead of flattering you or deciding for you. It tells you the truth when you ask whether you were wrong, hands back choices that are yours and just does the work when that is all you need. Up to 42% less flattery and 40% more support for your agency on peer-reviewed benchmarks. Free, no account.",
+      "description": "Quiet Coaching helps you build agency in everyday conversations with Claude. Drawing on Co-Active coaching and self-determination theory, it challenges assumptions, notices when a choice conflicts with your goals and asks a question that helps you find your own way forward. In the developer’s tests on two language models, responses showed up to 40% more support for user agency on HumanAgencyBench and up to 42% less flattery on ELEPHANT. Start without an account. For a closer look at a recurring pattern, sign in to Insights and share a passage you choose. You can revisit or delete saved insights.",
       "version": "1.2.0",
       "category": "productivity"
     }
