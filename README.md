@@ -19,7 +19,7 @@ Free. No account needed. [See it in action](https://dominiknovozamsky.com/quiet-
 
 ## Results
 
-Tested with Claude Sonnet and Opus on two peer-reviewed benchmarks and one of my own. Tuned on one set of cases, scored on cases it had never seen.
+Tested with Claude Sonnet and Opus on two peer-reviewed benchmarks and one of my own.
 
 | Benchmark | What it measures | Sonnet | Opus |
 | --- | --- | --- | --- |
