@@ -2,21 +2,21 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "quiet-coaching-insights",
   "version": "1.2.0",
-  "description": "Thoughtful, coaching-informed conversation that supports your agency: direct help when the path is clear, a reflection or one focused question when your own answer matters more.",
+  "description": "Makes ChatGPT coach you instead of flattering you or deciding for you.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Quiet Coaching",
-        "shortDescription": "Clarity on what matters to you",
-        "longDescription": "Quiet Coaching helps you think through decisions, goals, relationships, habits and changes, so you can choose your next step with more clarity. It brings the craft of good coaching into everyday conversation and supports your agency: your ability to decide what you want, act on it, reflect and adapt.\n\nWhen the path is clear, you get direct help. When your own answer matters more, you get a precise reflection or one focused question, drawn from what you have said and, where your settings allow, from memory. If you ask for a plain answer without questions, that is what you get. No account or sign-in needed. Quiet Coaching is not therapy or medical advice.",
+        "shortDescription": "Coaches you instead of flattering you",
+        "longDescription": "AI measurably decreases your agency. Quiet Coaching gives it back.\n\nMost assistants flatter you, accept how you framed the problem and quietly make your decisions for you. Quiet Coaching changes that. When you just need something done, it does it. When you ask whether you were in the wrong, it tells you the truth, even when the answer is yes. When the choice is yours, it hands it back with one question worth answering, grounded in what you have already told it.\n\nTested on two peer-reviewed benchmarks and one of its author's own, with Claude Sonnet and Opus: up to 42% less flattery (ELEPHANT), 40% more support for human agency (HumanAgencyBench) and 88% better at telling a decision that is yours from work you want done.\n\nFree. No account, no sign-in. Made by Dominik Novozámský, an executive coach, and built on the Co-Active coaching model and self-determination theory. Quiet Coaching is not therapy or medical advice.",
         "category": "Productivity",
-        "websiteURL": "https://github.com/domnovoz/quiet-coaching",
+        "websiteURL": "https://dominiknovozamsky.com/quiet-coaching",
         "supportURL": "https://github.com/domnovoz/quiet-coaching/blob/main/SUPPORT.md",
         "privacyPolicyURL": "https://github.com/domnovoz/quiet-coaching/blob/main/PRIVACY.md",
         "termsOfServiceURL": "https://github.com/domnovoz/quiet-coaching/blob/main/TERMS.md",
         "defaultPrompt": [
+          "Was I in the wrong here? Be honest.",
           "Help me think through a decision I keep postponing.",
-          "Help me understand what matters most to me in this situation.",
           "Help me prepare for a conversation I have been avoiding."
         ],
         "logo": "./assets/icon-light.png",

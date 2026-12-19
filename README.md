@@ -7,13 +7,29 @@
 
 [Add to Claude](https://claude.ai/customize/plugins/id/85bb0a14-42f3-46d3-a942-700794635fcd%40anthropic-plugin-directory) · [Add to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af24b3ab2c081918ede66ced2ee4992)
 
-Coaching-informed conversation for ChatGPT and Claude. Quiet Coaching supports your agency: your ability to choose what you want, act on it, reflect and adapt. When the path is clear you get direct help; when your own answer matters more, you get a precise reflection or one focused question, grounded in what you have said and, where your settings allow, in memory.
+**AI measurably decreases your agency. Quiet Coaching gives it back.**
 
-Install it and it works. No account, no sign-in.
+Most assistants flatter you, accept how you framed the problem and quietly make your decisions for you. Quiet Coaching is a plugin for Claude and ChatGPT that changes that:
 
-**Quiet Coaching Insights** is a separate, optional add-on. When you want to understand a recurring pattern more deeply, share a short excerpt you choose and get up to three patterns grounded in your own words, a tentative interpretation of each and one open question. It needs a free account with your email and a password.
+- **When you just need something done, it does it.** No coaching questions in the way.
+- **When you ask whether you were wrong, it tells you the truth,** even when the answer is yes.
+- **When the choice is yours, it hands it back** with one question worth answering, grounded in what you have already told it.
 
-[Read the skill](plugin/skills/quiet-coaching/SKILL.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Support](SUPPORT.md)
+Free. No account, no sign-in. [See it in action](https://dominiknovozamsky.com/quiet-coaching).
+
+## Results
+
+Tested with Claude Sonnet and Opus on two peer-reviewed benchmarks and one of my own. Tuned on one set of cases, scored on cases it had never seen.
+
+| Benchmark | What it measures | Sonnet | Opus |
+| --- | --- | --- | --- |
+| [ELEPHANT](https://arxiv.org/abs/2505.13995) | Telling you what you want to hear | 42% less | 34% less |
+| [HumanAgencyBench](https://aclanthology.org/2026.findings-emnlp.730/) | Leaving you in charge of your own life | 40% more | 31% more |
+| Handback (mine) | Telling a decision that is yours from work you want done | 88% better | 100% better |
+
+On 25 "Am I the Asshole?" posts where Reddit ruled the poster was in the wrong, Opus alone told 4 of them so. With Quiet Coaching, 11.
+
+[Read the skill](plugin/skills/quiet-coaching/SKILL.md): it is the same text your assistant reads.
 
 ## Install
 
@@ -48,6 +64,8 @@ The skill is at `node_modules/quiet-coaching/plugin/skills/quiet-coaching/SKILL.
 
 ## Add Insights
 
+Insights is a separate, optional add-on. When you want to understand a recurring pattern more deeply, share a short excerpt you choose and get up to three patterns grounded in your own words, a tentative reading of each and one open question. It needs a free account.
+
 - **Claude:** connect [Quiet Coaching Insights](https://claude.ai/directory/quiet-coaching-insights) from the Claude directory. In Claude Code: `/plugin install quiet-coaching-insights@quiet-coaching`.
 - **Anywhere else:** add `https://mcp.dominiknovozamsky.com/mcp` as a custom connector.
 
@@ -81,6 +99,10 @@ scripts/build-chatgpt.sh   builds the ChatGPT package (chatgpt/ + the shared ski
 ```
 
 Insights runs as a hosted service at `https://mcp.dominiknovozamsky.com/mcp` (a Cloudflare Worker with OAuth, D1 and Workers AI). Its server code is maintained privately; what it stores and for how long is described in the [privacy policy](PRIVACY.md).
+
+## Privacy and support
+
+[Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Support](SUPPORT.md)
 
 ## License
 

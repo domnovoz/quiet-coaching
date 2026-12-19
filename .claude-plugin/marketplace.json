@@ -5,13 +5,13 @@
     "url": "https://github.com/domnovoz"
   },
   "metadata": {
-    "description": "Quiet Coaching for Claude: a coaching-informed conversation skill, and the optional Insights add-on."
+    "description": "Quiet Coaching makes Claude coach you instead of flattering you or deciding for you. Plus Insights, an optional add-on."
   },
   "plugins": [
     {
       "name": "quiet-coaching",
       "source": "./plugin",
-      "description": "Thoughtful, coaching-informed conversation that supports your agency: direct help when the path is clear, a reflection or one focused question when your own answer matters more.",
+      "description": "Makes Claude coach you instead of flattering you or deciding for you. It tells you the truth when you ask whether you were wrong, hands back choices that are yours and just does the work when that is all you need. Up to 42% less flattery and 40% more support for your agency on peer-reviewed benchmarks. Free, no account.",
       "version": "1.2.0",
       "category": "productivity"
     },
