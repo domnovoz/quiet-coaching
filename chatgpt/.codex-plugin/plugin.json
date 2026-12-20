@@ -2,7 +2,7 @@
   "interface": {
     "displayName": "Quiet Coaching",
     "shortDescription": "Coaching for better decisions",
-    "longDescription": "A good coach helps you think for yourself long after the conversation ends. Quiet Coaching brings that same care to the hours you spend with AI. It can challenge an assumption, connect a decision to a goal you mentioned months ago when memory is enabled, or simply get on with the work you asked for.",
+    "longDescription": "A free coaching plugin that helps you think for yourself in a world where AI increasingly thinks for you. Quiet Coaching brings the principles of human coaching into your everyday conversations with AI. Drawing on what your assistant already remembers about you, it challenges your assumptions, recognises when your decisions conflict with your ambitions and asks questions that help you understand what’s really driving you. In my tests, it reduced flattery by 42% and increased support for independent judgment by 40%.",
     "category": "Productivity",
     "websiteURL": "https://dominiknovozamsky.com/quiet-coaching",
     "supportURL": "https://github.com/domnovoz/quiet-coaching/blob/main/SUPPORT.md",
@@ -82,13 +82,13 @@
         }
       },
       "publication": {
-        "release_notes": "Updated coaching guidance and personalisation. Insights is a separate private preview.",
+        "release_notes": "Updated the Quiet Coaching description.",
         "countries": []
       }
     }
   },
   "name": "quiet-coaching-insights",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "A free coaching plugin that helps you think through decisions in Claude and ChatGPT.",
   "author": {
     "name": "Dominik Novozámský"
