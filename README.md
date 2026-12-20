@@ -72,29 +72,6 @@ npx skills add domnovoz/quiet-coaching
 
 </details>
 
-<details>
-<summary>Insights tools and repository structure</summary>
-
-| Tool | What it does | Annotations |
-| --- | --- | --- |
-| `analyze_excerpt` | Analyzes an excerpt you agreed to share and saves the result | write, not destructive |
-| `list_insights` | Lists your recent saved insights | read-only |
-| `delete_insight` | Deletes one saved insight | destructive |
-| `delete_all_insights` | Deletes all saved insights | destructive |
-
-```
-plugin/                 the Claude plugin, and the skill shared with ChatGPT
-  skills/quiet-coaching/SKILL.md
-  .claude-plugin/plugin.json, .mcp.json   Claude plugin manifest and the optional Insights connection
-chatgpt/                ChatGPT plugin manifests (plugin.json, mcp.json, .codex-plugin/) and icons
-scripts/build-chatgpt.sh   builds the ChatGPT package (chatgpt/ + the shared skill) into dist/
-.claude-plugin/marketplace.json    Claude marketplace
-```
-
-Insights runs as a hosted service at `https://mcp.dominiknovozamsky.com/mcp` (a Cloudflare Worker with OAuth, D1 and Workers AI). The [privacy policy](PRIVACY.md) describes what the service stores and for how long.
-
-</details>
-
 [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Support](SUPPORT.md)
 
 © Dominik Novozámský. All rights reserved.

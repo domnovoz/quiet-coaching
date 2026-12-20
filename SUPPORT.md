@@ -1,9 +1,5 @@
 # Support
 
-Email [domnovoz@gmail.com](mailto:domnovoz@gmail.com) or open an issue at [github.com/domnovoz/quiet-coaching/issues](https://github.com/domnovoz/quiet-coaching/issues). We usually reply within a few working days.
+For help with Quiet Coaching, email [Dominik](mailto:domnovoz@gmail.com) or [open a GitHub issue](https://github.com/domnovoz/quiet-coaching/issues). Please keep private conversations, email addresses and account details out of public issues.
 
-Please keep personal excerpts and account details out of public GitHub issues.
-
-- **Delete my data.** Ask your assistant to delete all insights, or delete your account at [mcp.dominiknovozamsky.com/account](https://mcp.dominiknovozamsky.com/account).
-- **"The free analysis allowance for today has been reached."** The free service has a daily limit that resets at 00:00 UTC.
-- **Service status.** [mcp.dominiknovozamsky.com/health](https://mcp.dominiknovozamsky.com/health)
+For a private request about your data or to withdraw an early access request, [email Dominik](mailto:domnovoz@gmail.com). If you already have an Insights account, you can [delete it and all saved insights](https://mcp.dominiknovozamsky.com/account) even if your assistant is disconnected.

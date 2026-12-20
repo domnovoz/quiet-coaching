@@ -1,7 +1,7 @@
 {
   "name": "quiet-coaching",
-  "version": "1.2.1",
-  "description": "Quiet Coaching brings executive coaching into everyday conversations. Say you want to leave a project, but you’re proud of being the person everyone counts on. It might ask, “What would a dependable handover look like?” Drawing on Co-Active coaching and self-determination theory, it helps you question assumptions and build trust in your own judgment.\n\nIn the developer’s tests, replies showed up to 40% more support for your agency on HumanAgencyBench and up to 42% less flattery on ELEPHANT.",
+  "version": "1.3.0",
+  "description": "A good coach helps you think for yourself long after the conversation ends. Quiet Coaching brings that same care to the hours you spend with AI. It can challenge an assumption, connect a decision to a goal you mentioned months ago when memory is enabled, or simply get on with the work you asked for.",
   "author": {
     "name": "Dominik Novozámský",
     "url": "https://github.com/domnovoz"
