@@ -2,7 +2,7 @@
   "interface": {
     "displayName": "Quiet Coaching",
     "shortDescription": "Coaching for better decisions",
-    "longDescription": "Quiet Coaching brings executive coaching into everyday conversations. Say you want to leave a project, but you’re proud of being the person everyone counts on. It might ask, “What would a dependable handover look like?” Drawing on Co-Active coaching and self-determination theory, it helps you question assumptions and build trust in your own judgment.\n\nIn the developer’s tests, replies showed up to 40% more support for your agency on HumanAgencyBench and up to 42% less flattery on ELEPHANT. Start without an account. If you want to explore a recurring pattern, sign in to Insights and share a passage you choose.",
+    "longDescription": "Quiet Coaching brings executive coaching into everyday conversations. Say you want to leave a project, but you’re proud of being the person everyone counts on. It might ask, “What would a dependable handover look like?” Drawing on Co-Active coaching and self-determination theory, it helps you question assumptions and build trust in your own judgment.\n\nIn the developer’s tests, replies showed up to 40% more support for your agency on HumanAgencyBench and up to 42% less flattery on ELEPHANT.",
     "category": "Productivity",
     "websiteURL": "https://dominiknovozamsky.com/quiet-coaching",
     "supportURL": "https://github.com/domnovoz/quiet-coaching/blob/main/SUPPORT.md",
@@ -28,7 +28,7 @@
           "I have negotiated successfully with clients, but asking my manager for a smaller workload feels different. Help me think about it.",
           "Rewrite this message so it is clear and warm: I cannot take on the extra work this week.",
           "Please answer directly without coaching questions: what is the difference between an intention and a commitment?",
-          "I'd like a deeper look at a pattern. You can share this excerpt with Quiet Coaching Insights: \"Every time I sit down to update my CV I find something more urgent.\""
+          "I keep putting off a career change. Help me understand what I am reluctant to give up."
         ],
         "commerce": false,
         "demo_recording_url": "https://github.com/domnovoz/quiet-coaching/blob/main/assets/quiet-coaching-demo.mp4",
@@ -82,7 +82,7 @@
         }
       },
       "publication": {
-        "release_notes": "Shorter directory description with a coaching example and a clearer explanation of when Insights requires sign-in.",
+        "release_notes": "Updated the description and conversation starters to focus on coaching.",
         "countries": []
       }
     }

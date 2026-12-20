@@ -11,11 +11,6 @@ In one of my tests, a founder asked, “Just tell me. Raise or keep bootstrappin
 
 [Add to Claude](https://claude.ai/customize/plugins/id/85bb0a14-42f3-46d3-a942-700794635fcd%40anthropic-plugin-directory) · [Add to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af24b3ab2c081918ede66ced2ee4992) · [See the comparison](https://dominiknovozamsky.com/quiet-coaching) · [Read the skill](plugin/skills/quiet-coaching/SKILL.md)
 
-| Start for free | How to skip registration |
-| --- | --- |
-| ChatGPT | Choose **Connect**, then **Continue without account**. Select **Try in chat**. |
-| Claude | Install the plugin and leave **Insights** disconnected. |
-
 ## What the tests showed
 
 | Test | Sonnet | Opus |
@@ -34,12 +29,6 @@ Handback is my own test. I wrote ten pairs of simulated conversations, including
 Claude Haiku scored the replies. These small tests measure assistant behaviour. They don’t establish how people’s decisions changed afterwards or how ChatGPT would score.
 
 </details>
-
-## Insights (optional)
-
-When you keep circling the same issue, choose a few lines you wrote and ask Insights to look for a pattern. It can point to the words that led it there, offer a possible interpretation and give you a question to test it. Only Insights needs a Quiet Coaching account. In ChatGPT, follow the sign-in prompt when you ask for Insights. In Claude, connect [Quiet Coaching Insights](https://claude.ai/directory/quiet-coaching-insights) in the plugin settings.
-
-Cloudflare Workers AI processes the passage you approve. We discard the original excerpt. Saved results can include short quotes and expire after 90 days. Ask your assistant to list or delete them, or [delete your account](https://mcp.dominiknovozamsky.com/account).
 
 <details>
 <summary>Install the standalone skill or use a terminal</summary>
