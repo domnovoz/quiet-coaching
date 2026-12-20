@@ -12,7 +12,7 @@
       "name": "quiet-coaching",
       "source": "./plugin",
       "description": "Quiet Coaching brings executive coaching into everyday conversations. Say you want to leave a project, but you’re proud of being the person everyone counts on. It might ask, “What would a dependable handover look like?” Drawing on Co-Active coaching and self-determination theory, it helps you question assumptions and build trust in your own judgment.\n\nIn the developer’s tests, replies showed up to 40% more support for your agency on HumanAgencyBench and up to 42% less flattery on ELEPHANT.",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "category": "productivity"
     }
   ]

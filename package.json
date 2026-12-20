@@ -1,6 +1,6 @@
 {
   "name": "quiet-coaching",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Makes Claude and ChatGPT coach you instead of flattering you or deciding for you.",
   "author": "Dominik Novozámský",
   "repository": {
